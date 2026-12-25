@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+<g transform="rotate(0 720 450)">
+<path d="M-30 259 H165 C250 259 214 177 295 177 H345" stroke="#263042" stroke-width="17"/><path d="M-30 259 H165 C250 259 214 177 295 177 H345" stroke="#52ebbf" stroke-width="5"/><circle cx="345" cy="177" r="19" fill="#10151e" stroke="#364255" stroke-width="4"/><circle cx="345" cy="177" r="9" fill="#52ebbf"/>
+<path d="M-30 400 H119 C204 400 168 318 249 318 H299" stroke="#263042" stroke-width="17"/><path d="M-30 400 H119 C204 400 168 318 249 318 H299" stroke="#50bbff" stroke-width="5"/><circle cx="299" cy="318" r="19" fill="#10151e" stroke="#364255" stroke-width="4"/><circle cx="299" cy="318" r="9" fill="#50bbff"/>
+<path d="M-30 541 H73 C158 541 122 459 203 459 H253" stroke="#263042" stroke-width="17"/><path d="M-30 541 H73 C158 541 122 459 203 459 H253" stroke="#ff6576" stroke-width="5"/><circle cx="253" cy="459" r="19" fill="#10151e" stroke="#364255" stroke-width="4"/><circle cx="253" cy="459" r="9" fill="#ff6576"/>
+<path d="M-30 682 H27 C112 682 76 600 157 600 H207" stroke="#263042" stroke-width="17"/><path d="M-30 682 H27 C112 682 76 600 157 600 H207" stroke="#ffcb58" stroke-width="5"/><circle cx="207" cy="600" r="19" fill="#10151e" stroke="#364255" stroke-width="4"/><circle cx="207" cy="600" r="9" fill="#ffcb58"/>
+</g>
+<g transform="rotate(180 720 450)">
+<path d="M-30 259 H165 C250 259 214 177 295 177 H345" stroke="#263042" stroke-width="17"/><path d="M-30 259 H165 C250 259 214 177 295 177 H345" stroke="#52ebbf" stroke-width="5"/><circle cx="345" cy="177" r="19" fill="#10151e" stroke="#364255" stroke-width="4"/><circle cx="345" cy="177" r="9" fill="#52ebbf"/>
+<path d="M-30 400 H119 C204 400 168 318 249 318 H299" stroke="#263042" stroke-width="17"/><path d="M-30 400 H119 C204 400 168 318 249 318 H299" stroke="#50bbff" stroke-width="5"/><circle cx="299" cy="318" r="19" fill="#10151e" stroke="#364255" stroke-width="4"/><circle cx="299" cy="318" r="9" fill="#50bbff"/>
+<path d="M-30 541 H73 C158 541 122 459 203 459 H253" stroke="#263042" stroke-width="17"/><path d="M-30 541 H73 C158 541 122 459 203 459 H253" stroke="#ff6576" stroke-width="5"/><circle cx="253" cy="459" r="19" fill="#10151e" stroke="#364255" stroke-width="4"/><circle cx="253" cy="459" r="9" fill="#ff6576"/>
+<path d="M-30 682 H27 C112 682 76 600 157 600 H207" stroke="#263042" stroke-width="17"/><path d="M-30 682 H27 C112 682 76 600 157 600 H207" stroke="#ffcb58" stroke-width="5"/><circle cx="207" cy="600" r="19" fill="#10151e" stroke="#364255" stroke-width="4"/><circle cx="207" cy="600" r="9" fill="#ffcb58"/>
+</g>
+</svg>

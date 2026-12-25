@@ -1,0 +1,346 @@
+#home:not([hidden]) {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  overflow: auto;
+  display: flex;
+  background:
+    radial-gradient(ellipse at 50% 28%, #15403966, transparent 57%),
+    url(loom.svg) center/cover,
+    radial-gradient(#334251 1px, transparent 1.2px) center/24px 24px,
+    #0c121b;
+  padding: 24px 14px;
+}
+body:has(#home:not([hidden])) > main,
+body:has(#home:not([hidden])) > header {
+  visibility: hidden;
+}
+.hub {
+  width: min(100%, 510px);
+  margin: auto;
+  text-align: center;
+}
+.logo {
+  font-weight: 900;
+  font-size: clamp(28px, 10vw, 56px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.24em;
+  letter-spacing: 0.095em;
+}
+.logo img {
+  width: 1.15em;
+  filter: drop-shadow(0 0 25px #73f5cf33);
+}
+.hub p {
+  color: #c1d1dc;
+  margin: 14px 0 38px;
+  font-size: clamp(15px, 3.8vw, 19px);
+}
+.hub .power {
+  width: 100%;
+  height: 60px;
+  background: #73f5cf;
+  color: #0c2824;
+  font-size: 18px;
+  font-weight: 750;
+  box-shadow: 0 6px 32px #45efb41c;
+}
+.hub .power:hover:not(:disabled) {
+  background: #abffe5;
+  color: #101c26;
+}
+.power span {
+  font-size: 22px;
+}
+.slots,
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 14px 0;
+}
+.slots button {
+  height: auto;
+  padding: 22px;
+  align-items: stretch;
+  flex-direction: column;
+  text-align: left;
+  background: #172230;
+  border: 1px solid #354256;
+  color: #c4d4e7;
+}
+.slots b {
+  font-size: 21px;
+  color: white;
+}
+.slots b i {
+  float: right;
+  font-style: normal;
+  color: #73f5cf;
+}
+.slots span {
+  font-weight: 400;
+  flex: 1;
+}
+.slots .meter {
+  height: 5px;
+  background: #344255;
+  overflow: hidden;
+  border-radius: 4px;
+  margin-top: 18px;
+}
+.slots button + button .meter i {
+  background: #75c7ff;
+}
+.slots button + button :is(small, i) {
+  color: #75c7ff;
+}
+.links {
+  display: flex;
+  justify-content: space-between;
+}
+.links button {
+  padding: 0 10px;
+}
+#storageNotice {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 90;
+  background: #572531;
+  color: white;
+  font-size: 12px;
+  height: auto;
+  padding: 6px;
+  width: max-content;
+  max-width: 100%;
+}
+.choice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #334153;
+}
+.choice input {
+  width: 23px;
+  height: 23px;
+  accent-color: #73f5cf;
+}
+article .danger {
+  color: #ff9ca6;
+}
+.tabs button[aria-pressed='true'] {
+  background: #20493f;
+  color: #87ffda;
+}
+article button.lessonRow {
+  display: flex;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 12px;
+  width: 100%;
+  height: auto;
+  min-height: 46px;
+}
+.lessonRow em {
+  margin-left: auto;
+}
+#menuBtn {
+  font-size: 19px;
+  padding: 0 8px;
+}
+#message button:first-child {
+  color: #76f3cc;
+}
+body.contrast {
+  background: #000;
+  color: white;
+}
+.contrast :is(button, nav, .slots button, header, dialog, #message, #tray) {
+  border-color: #a9bfda;
+  background: #080c15;
+  color: white;
+}
+.contrast #panel {
+  filter: contrast(1.24);
+}
+.contrast :is(article p, small, .hub p) {
+  color: white;
+}
+@keyframes powerOn {
+  0%,
+  100% {
+    filter: none;
+  }
+  35% {
+    filter: brightness(1.4) drop-shadow(0 0 6px #6dfbcd77);
+  }
+}
+.powered {
+  animation: powerOn 0.72s ease-out;
+}
+.still * {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+:focus-visible {
+  outline: 3px solid #ffdb86;
+  outline-offset: 1px;
+}
+@media (max-width: 550px) {
+  .slots button {
+    padding: 16px 12px;
+  }
+  .slots span,
+  .links button {
+    font-size: 12px;
+  }
+  .links button {
+    padding: 0 4px;
+  }
+  .slots {
+    gap: 8px;
+  }
+  .slots small {
+    font-size: 10px;
+  }
+  .hub p {
+    margin-bottom: 26px;
+  }
+}
+@media (max-width: 470px) {
+  body:not(.training) header strong {
+    font-size: 0;
+    gap: 0;
+  }
+  body:not(.training) header strong svg {
+    display: block;
+    width: 26px;
+  }
+}
+@media (max-width: 365px) {
+  body:not(.training) header strong {
+    display: none;
+  }
+  header {
+    justify-content: space-around;
+  }
+}
+@media (max-height: 539px) {
+  body {
+    min-height: 0;
+  }
+  header {
+    height: 40px;
+    gap: 5px;
+    padding: 0 6px;
+  }
+  header button,
+  header #build,
+  footer button,
+  nav button,
+  section button {
+    height: 34px;
+    min-width: 34px;
+    padding: 0 7px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+  }
+  body main,
+  body:has(.lab) main {
+    padding: 1px 0;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    justify-items: center;
+  }
+  main section,
+  body:has(.lab) main section {
+    margin: 0;
+    gap: 3px;
+  }
+  section div {
+    min-width: 0;
+  }
+  section h1 {
+    font-size: 14px;
+    margin: 0;
+  }
+  section small {
+    font-size: 10px;
+  }
+  main nav {
+    margin: 0;
+    gap: 1px;
+    padding: 0;
+    height: 38px;
+  }
+  main #stage,
+  main #stage.lab {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+  }
+  main :is(#stage, #message, footer, #tray) {
+    grid-column: 1/-1;
+  }
+  main #message,
+  body:has(.lab) main #message {
+    margin: 0;
+    padding: 2px 6px;
+    min-height: 28px;
+    font-size: 12px;
+  }
+  main #message button {
+    height: 30px;
+  }
+  main footer {
+    margin: 0;
+  }
+  #tray {
+    padding: 2px;
+  }
+  #tray button {
+    height: 36px;
+  }
+  @media (max-width: 740px) {
+    .bench nav button {
+      font-size: 11px;
+      padding: 0 4px;
+      min-width: 30px;
+    }
+    .bench #scale {
+      display: none;
+    }
+    .bench section h1 {
+      max-width: 135px;
+    }
+  }
+}
+@media (max-width: 850px) and (min-height: 620px) {
+  #home:not([hidden]) {
+    background:
+      radial-gradient(ellipse at 50% 28%, #15403966, transparent 57%),
+      url(ends.svg) center top/100% 19% no-repeat,
+      url(ends.svg) center bottom/100% 19% no-repeat,
+      radial-gradient(#334251 1px, transparent 1.2px) center/24px 24px,
+      #0c121b;
+  }
+}
+@media (max-height: 539px) {
+  #tray button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  #tray button b {
+    margin: 0;
+  }
+}

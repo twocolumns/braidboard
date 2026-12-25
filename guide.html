@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; manifest-src 'self'; worker-src 'self'; frame-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"
+  /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Braidboard · How to play</title
+  ><link rel="stylesheet" href="style.css" />
+  <body id="printGuide">
+    <header>
+      <strong>BRAIDBOARD</strong><a id="build" href="index.html">Play</a
+      ><button onclick="window.print()">Print guide</button>
+    </header>
+    <article></article>
+    <dialog></dialog>
+    <script src="lab.js"></script>
+    <script src="display.js"></script>
+    <script src="shared.js"></script>
+    <script src="guide.js"></script>
+    <script>
+      $('article').innerHTML = guideMarkup(true)
+      window.onbeforeprint = () => {
+        searchGuide('')
+        document.querySelectorAll('details').forEach((el) => (el.open = true))
+      }
+    </script>
+  </body>
+</html>

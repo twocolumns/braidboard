@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; manifest-src 'self'; worker-src 'self'; frame-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"
+  /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,viewport-fit=cover"
+  /><title>Braidboard • Circuit puzzles</title>
+  <meta name="theme-color" content="#0e151e" /><link rel="icon" href="icon.svg" /><link
+    rel="apple-touch-icon"
+    href="icon192.png"
+  /><link rel="manifest" href="manifest.webmanifest" /><link
+    rel="stylesheet"
+    href="style.css"
+  /><link rel="stylesheet" href="release.css" />
+  <header>
+    <button id="menuBtn" aria-label="Main menu" onclick="home()">☰</button>
+    <strong
+      ><svg width="43" height="34" viewBox="30 74 452 364">
+        <g fill="none"><path d="M80 176C160 176 176 336 256 336S352 176 432 176" stroke="#73f5cf" stroke-width="44"/><path d="M80 336C160 336 176 176 256 176S352 336 432 336" stroke="#10151e" stroke-width="84"/><path d="M80 336C160 336 176 176 256 176S352 336 432 336" stroke="#50bbff" stroke-width="44"/><path d="M256 336C336 336 352 176 432 176" stroke="#10151e" stroke-width="84"/><path d="M256 336C336 336 352 176 432 176" stroke="#73f5cf" stroke-width="44"/></g>
+        <g fill="#10151e" stroke-width="24"><g stroke="#73f5cf"><circle cx="80" cy="176" r="34"/><circle cx="432" cy="176" r="34"/></g><g stroke="#50bbff"><circle cx="80" cy="336" r="34"/><circle cx="432" cy="336" r="34"/></g></g></svg
+      >BRAIDBOARD</strong
+    >
+    <a id="build" href="index.html">Learn</a>
+    <button class="courseButton" onclick="courseMenu()">Tutorial</button
+    ><button class="boardsButton" onclick="boards()" data-i="grid">Boards</button
+    ><button onclick="handbook()" data-i="book" aria-label="Field guide">
+      <span>Field guide</span>
+    </button>
+  </header>
+  <div id="home" hidden></div>
+  <main class="bench">
+    <section>
+      <button data-i="left" aria-label="Previous board" onclick="loadBoard(n - 1)"></button>
+      <div>
+        <small id="count"></small>
+        <h1></h1>
+      </div>
+      <button data-i="right" aria-label="Next board" onclick="loadBoard(n + 1)"></button>
+    </section>
+    <nav aria-label="Board controls">
+      <button aria-label="Zoom out" onclick="zoom(1 / 1.35)">−</button
+      ><output id="scale">100%</output
+      ><button aria-label="Zoom in" onclick="zoom(1.35)">＋</button
+      ><button onclick="zoom(0)">Fit</button><button onclick="tidy()" class="tidy">Tidy</button
+      ><button onclick="back()" id="back">Undo</button
+      ><button onclick="forward()" id="forward">Redo</button
+      ><button onclick="clearBoard()">Reset</button>
+    </nav>
+    <div id="stage" class="lab"><svg id="panel" role="group" aria-label="Workbench"></svg></div>
+    <div id="message" role="status"></div>
+    <div id="tray" aria-label="Component tray"></div>
+  </main>
+  <dialog>
+    <button
+      id="close"
+      aria-label="Close"
+      data-i="close"
+      onclick="this.parentNode.close()"
+    ></button>
+    <article></article>
+  </dialog>
+  <script src="lab.js"></script>
+  <script src="boards.js"></script>
+  <script src="display.js"></script>
+  <script src="tutor.js"></script>
+  <script src="shared.js"></script>
+  <script src="guide.js"></script>
+  <script src="engine.js"></script>
+  <script src="saves.js"></script>
+  <script src="course.js"></script>
+  <script src="release.js"></script>
+
+  <script src="composer.js"></script>
+  <script src="build.js"></script>
+</html>
